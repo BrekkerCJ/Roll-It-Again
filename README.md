@@ -4,13 +4,6 @@ Aplicación móvil para tirar dados de rol, hecha con **Flutter**. Siete dados, 
 
 > Proyecto personal para practicar desarrollo móvil multiplataforma, gestión de estado con Provider, animaciones y uso de sensores.
 
-## Capturas
-
-<!-- Sustituye estas rutas por tus capturas (por ejemplo, en docs/capturas/) -->
-| Pantalla principal | Tirada en curso | Tema oscuro |
-|---|---|---|
-| ![Pantalla principal](docs/capturas/principal.png) | ![Tirada](docs/capturas/tirada.png) | ![Tema oscuro](docs/capturas/oscuro.png) |
-
 ## Funciones
 
 - **Siete dados:** d4, d6, d8, d10, d12, d20 y d100.
@@ -18,10 +11,6 @@ Aplicación móvil para tirar dados de rol, hecha con **Flutter**. Siete dados, 
 - **Tirada al agitar el móvil:** usa el acelerómetro con `sensors_plus`. Una agitación larga cuenta como una sola tirada y no se activa con cualquier movimiento.
 - **Tema claro y oscuro.**
 - **Dados con reglas propias:** el d10 da resultados de 0 a 9 y el d100 da decenas (0, 10… 90).
-
-## Próximos pasos
-
-- [ ] Widgets en la pantalla de inicio, uno por dado, para tirar sin abrir la app. <!-- Ajusta si ya lo tienes terminado -->
 
 ## Tecnologías
 
